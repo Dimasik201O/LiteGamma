@@ -1,0 +1,8 @@
+name: LiteGamma
+version: '${project.version}'
+main: org.dimasik.litegamma.LiteGamma
+api-version: '1.16'
+depend:
+  - ProtocolLib
+commands:
+  litegamma:
